@@ -45,8 +45,7 @@ Bidireccionalidad: la familia también debe poder preguntar, plantear dificultad
 Regularidad: definir canales y momentos estables evita que la escuela aparezca solo cuando hay un problema.
 Anticipación: informar antes de que la situación se agrave, no después de superar el límite de inasistencias.
 Cuidado y privacidad: los temas individuales se tratan en entrevista o llamada, nunca en grupos colectivos.
-
- Fuente(enlace)·· https://edifice.io/es/noticias/comunicacion-escuela-familia-como-mejorarla-y-evitar-errores-comunes/
+.Fuente(enlace)·· https://edifice.io/es/noticias/comunicacion-escuela-familia-como-mejorarla-y-evitar-errores-comunes/
 -https://archivos.agenciaeducacion.cl/talleres/Taller_Entrevista_con_apoderados.pdf
 -https://eleduca.online/2026/03/la-entrevista-a-padres-guia-practica/
-·· Fecha de la fuente·· 10/12/2026
+. Fecha de la fuente·· 10/12/2026
