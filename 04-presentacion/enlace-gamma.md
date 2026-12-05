@@ -1,6 +1,6 @@
 # Presentación para la reunión de familias (Gamma)
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Acompanar-la-trayectoria-escolar-es-una-tarea-compartida-lpoqqyjygukl8pa
 
 ## Estructura obligatoria (6 láminas)
 1. Portada (curso, escuela, fecha de reunión)
