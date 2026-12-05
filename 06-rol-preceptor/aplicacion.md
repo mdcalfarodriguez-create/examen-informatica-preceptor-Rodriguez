@@ -4,12 +4,12 @@
 Para cada uno indicá: la tarea del preceptor, la herramienta y cómo la usarías.
 
 ### Uso 1
-- **Tarea del preceptor:**Tarea del preceptor: organizar la asistencia, las llegadas tarde y las justificaciones.
+- **Tarea del preceptor:** organizar la asistencia, las llegadas tarde y las justificaciones.
 - **Herramienta:** planilla de calculo 
 - **Cómo la usaría:** registraría diariamente las novedades de cada curso, aplicaría filtros para encontrar rápidamente a un estudiante y mantendría actualizada la información para comunicarla al equipo docente y a las familias. 
 
 ### Uso 2
-- **Tarea del preceptor:** Tarea del preceptor: comunicar avisos, reuniones, cambios de horario y situaciones importantes.
+- **Tarea del preceptor:**  comunicar avisos, reuniones, cambios de horario y situaciones importantes.
 - **Herramienta:** correo electrónico o plataforma institucional
 - **Cómo la usaría:**  redactaría mensajes claros, los enviaría a los destinatarios correspondientes y guardaría las comunicaciones importantes para poder consultar después qué se informó y cuándo.
 
