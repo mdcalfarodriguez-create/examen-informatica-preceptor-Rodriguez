@@ -1,7 +1,7 @@
 # Informe de situación del curso
 
-- **Enlace a Google Docs (cualquier persona con el enlace puede ver):**
-- **Archivo subido:** `03-informe/informe.pdf`
+- **Enlace a Google Docs (cualquier persona con el enlace puede ver):** https://docs.google.com/document/d/1msvPTfVD71XgaQB8FES_jH1cq94eXAo1DcOlljXVIcA/edit?usp=sharing
+- **Archivo subido:** `03-informe/informe.pdf` 
 
 ## Estructura obligatoria del informe (1–2 páginas)
 1. **Resumen ejecutivo** (máximo 5 líneas)
